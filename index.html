@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Timetable Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Timetable Generator</h1>
+
+<div class="form">
+    <label>Subjects:</label>
+    <input id="subjects" placeholder="dbms,os,se,atcd,pps">
+
+    <label>Faculty:</label>
+    <input id="faculty" placeholder="ravi,sita,anil,teja,diya">
+
+    <label>Time Slots:</label>
+    <input id="slots" placeholder="7:30-8:25,8:25-9:20,9:20-10:15,10:45-11:40,11:40-12:35,12:35-1:30">
+
+    <label>Lab Subjects (3-4):</label>
+    <input id="labs" placeholder="dbmslab,oslab,selab">
+
+    <label>Select Sections:</label>
+    <select id="sections" multiple>
+        <option value="A">Section A</option>
+        <option value="B">Section B</option>
+        <option value="C">Section C</option>
+    </select>
+
+    <br><br>
+    <button onclick="generate()">Generate Timetable</button>
+    <button onclick="checkClashes()">Check Clashes</button>
+</div>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
